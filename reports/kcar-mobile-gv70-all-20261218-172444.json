@@ -1,0 +1,1101 @@
+[
+  {
+    "listRank": 1,
+    "carCd": "61450439",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 3.5 AWD",
+    "price": "5,690만원",
+    "year": "25년 10월식(26년형)",
+    "mileage": "3,121km",
+    "fuel": "가솔린",
+    "center": "해운대직영점",
+    "labels": [
+      "4WD",
+      "제조사AS",
+      "브라운시트"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61450439",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "4WD;제조사AS;브라운시트",
+      "mfgDt": "202510",
+      "prc": "5690",
+      "milg": "3121"
+    },
+    "firstRegistrationDate": "25년 10월식(26년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 2회",
+    "rentHistory": "없음",
+    "ownDamage": "총 6,671,648원 (1건)",
+    "warningHistory": "없음",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "내차 피해 있음"
+    ],
+    "unknowns": []
+  },
+  {
+    "listRank": 2,
+    "carCd": "61445723",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 3.5 AWD",
+    "price": "5,680만원",
+    "year": "25년 12월식(26년형)",
+    "mileage": "12,260km",
+    "fuel": "가솔린",
+    "center": "김포공항직영점",
+    "labels": [
+      "1인소유",
+      "제조사AS",
+      "보험이력없음"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61445723",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "1인소유;제조사AS;보험이력없음",
+      "mfgDt": "202512",
+      "prc": "5680",
+      "milg": "12260"
+    },
+    "firstRegistrationDate": "25년 12월식(26년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "없음",
+    "warningHistory": "없음",
+    "passed": true,
+    "needsReview": false,
+    "failures": [],
+    "unknowns": []
+  },
+  {
+    "listRank": 3,
+    "carCd": "61446747",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 3.5 스포츠 AWD",
+    "price": "5,550만원",
+    "year": "25년 10월식(26년형)",
+    "mileage": "4,574km",
+    "fuel": "가솔린",
+    "center": "분당용인직영점",
+    "labels": [
+      "특옵션",
+      "짧은 Km",
+      "보험이력없음"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61446747",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "특옵션;짧은 Km;보험이력없음",
+      "mfgDt": "202510",
+      "prc": "5550",
+      "milg": "4574"
+    },
+    "firstRegistrationDate": "25년 10월식(26년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "없음",
+    "warningHistory": "없음",
+    "passed": true,
+    "needsReview": false,
+    "failures": [],
+    "unknowns": []
+  },
+  {
+    "listRank": 4,
+    "carCd": "61446692",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 3.5 AWD",
+    "price": "5,330만원",
+    "year": "25년 10월식(26년형)",
+    "mileage": "2,782km",
+    "fuel": "가솔린",
+    "center": "양산직영점",
+    "labels": [
+      "1인소유",
+      "제조사AS",
+      "신차급"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61446692",
+    "api": {
+      "acdtHistCnts": "단순수리",
+      "acdtHistCd": "100",
+      "hotmarkNm": "1인소유;제조사AS;신차급",
+      "mfgDt": "202510",
+      "prc": "5330",
+      "milg": "2782"
+    },
+    "firstRegistrationDate": "25년 10월식(26년형)",
+    "accidentHistory": "단순수리",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "총 2,161,710원 (1건)",
+    "warningHistory": "없음",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "내차 피해 있음",
+      "무사고 아님"
+    ],
+    "unknowns": []
+  },
+  {
+    "listRank": 5,
+    "carCd": "61435306",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 3.5 AWD",
+    "price": "5,290만원",
+    "year": "24년 10월식(25년형)",
+    "mileage": "22,096km",
+    "fuel": "가솔린",
+    "center": "평택직영점",
+    "labels": [
+      "4WD",
+      "제조사AS"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61435306",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "4WD;제조사AS",
+      "mfgDt": "202410",
+      "prc": "5290",
+      "milg": "22096"
+    },
+    "firstRegistrationDate": "24년 10월식(25년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "총 309,700원 (1건)",
+    "warningHistory": "리콜필요 (1건)",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "내차 피해 있음"
+    ],
+    "unknowns": [
+      "주의 이력 확인 불가"
+    ]
+  },
+  {
+    "listRank": 6,
+    "carCd": "61450599",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 3.5 AWD",
+    "price": "5,290만원",
+    "year": "24년 5월식(25년형)",
+    "mileage": "35,817km",
+    "fuel": "가솔린",
+    "center": "용인직영점",
+    "labels": [
+      "1인소유",
+      "제조사AS",
+      "베이지시트"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61450599",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "1인소유;제조사AS;베이지시트",
+      "mfgDt": "202405",
+      "prc": "5290",
+      "milg": "35817"
+    },
+    "firstRegistrationDate": "24년 5월식(25년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "총 2,048,150원 (3건)",
+    "warningHistory": "리콜필요 (1건)",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "내차 피해 있음"
+    ],
+    "unknowns": [
+      "주의 이력 확인 불가"
+    ]
+  },
+  {
+    "listRank": 7,
+    "carCd": "61442540",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 3.5 스포츠 AWD",
+    "price": "5,120만원",
+    "year": "24년 6월식(25년형)",
+    "mileage": "21,124km",
+    "fuel": "가솔린",
+    "center": "광주풍암직영점",
+    "labels": [
+      "짧은 Km",
+      "제조사AS",
+      "신차급"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61442540",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "짧은 Km;제조사AS;신차급",
+      "mfgDt": "202406",
+      "prc": "5120",
+      "milg": "21124"
+    },
+    "firstRegistrationDate": "24년 6월식(25년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 0회",
+    "rentHistory": "없음",
+    "ownDamage": "총 2,721,623원 (2건)",
+    "warningHistory": "리콜필요 (1건)",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "내차 피해 있음"
+    ],
+    "unknowns": [
+      "주의 이력 확인 불가"
+    ]
+  },
+  {
+    "listRank": 8,
+    "carCd": "61452641",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 2.5  AWD",
+    "price": "5,100만원",
+    "year": "25년 6월식",
+    "mileage": "8,103km",
+    "fuel": "가솔린",
+    "center": "홈서비스 메가센터",
+    "labels": [
+      "1인소유",
+      "4WD",
+      "베이지시트"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61452641",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "1인소유;4WD;베이지시트",
+      "mfgDt": "202506",
+      "prc": "5100",
+      "milg": "8103"
+    },
+    "firstRegistrationDate": "25년 6월식",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 0회",
+    "rentHistory": "없음",
+    "ownDamage": "총 1,247,110원 (1건)",
+    "warningHistory": "없음",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "내차 피해 있음"
+    ],
+    "unknowns": []
+  },
+  {
+    "listRank": 9,
+    "carCd": "61454649",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 2.5  AWD",
+    "price": "4,870만원",
+    "year": "24년 6월식(25년형)",
+    "mileage": "2,766km",
+    "fuel": "가솔린",
+    "center": "장한평직영점",
+    "labels": [
+      "특옵션",
+      "1인소유",
+      "신차급"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61454649",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "특옵션;1인소유;신차급",
+      "mfgDt": "202406",
+      "prc": "4870",
+      "milg": "2766"
+    },
+    "firstRegistrationDate": "24년 6월식(25년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "총 667,940원 (1건)",
+    "warningHistory": "없음",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "내차 피해 있음"
+    ],
+    "unknowns": []
+  },
+  {
+    "listRank": 10,
+    "carCd": "61442542",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 3.5 스포츠 AWD",
+    "price": "4,850만원",
+    "year": "24년 6월식(25년형)",
+    "mileage": "43,093km",
+    "fuel": "가솔린",
+    "center": "광주수완직영점",
+    "labels": [
+      "특옵션",
+      "제조사AS",
+      "베이지시트"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61442542",
+    "api": {
+      "acdtHistCnts": "사고",
+      "acdtHistCd": "200",
+      "hotmarkNm": "특옵션;제조사AS;베이지시트",
+      "mfgDt": "202406",
+      "prc": "4850",
+      "milg": "43093"
+    },
+    "firstRegistrationDate": "24년 6월식(25년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 0회",
+    "rentHistory": "없음",
+    "ownDamage": "총 1,960,853원 (1건)",
+    "warningHistory": "리콜필요 (1건)",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "내차 피해 있음"
+    ],
+    "unknowns": [
+      "주의 이력 확인 불가"
+    ]
+  },
+  {
+    "listRank": 11,
+    "carCd": "61448456",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 2.5  AWD",
+    "price": "4,820만원",
+    "year": "24년 11월식(25년형)",
+    "mileage": "20,575km",
+    "fuel": "가솔린",
+    "center": "해운대직영점",
+    "labels": [
+      "1인소유",
+      "짧은 Km",
+      "주행보조"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61448456",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "1인소유;짧은 Km;주행보조",
+      "mfgDt": "202411",
+      "prc": "4820",
+      "milg": "20575"
+    },
+    "firstRegistrationDate": "24년 11월식(25년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "없음",
+    "warningHistory": "없음",
+    "passed": true,
+    "needsReview": false,
+    "failures": [],
+    "unknowns": []
+  },
+  {
+    "listRank": 12,
+    "carCd": "61446800",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 2.5  AWD",
+    "price": "4,790만원",
+    "year": "24년 10월식(25년형)",
+    "mileage": "20,769km",
+    "fuel": "가솔린",
+    "center": "김포직영점",
+    "labels": [
+      "1인소유",
+      "제조사AS",
+      "보험이력없음"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61446800",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "1인소유;제조사AS;보험이력없음",
+      "mfgDt": "202410",
+      "prc": "4790",
+      "milg": "20769"
+    },
+    "firstRegistrationDate": "24년 10월식(25년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "없음",
+    "warningHistory": "없음",
+    "passed": true,
+    "needsReview": false,
+    "failures": [],
+    "unknowns": []
+  },
+  {
+    "listRank": 13,
+    "carCd": "61419603",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 2.5  스포츠 2WD",
+    "price": "4,650만원 4,790만원",
+    "year": "24년 8월식(25년형)",
+    "mileage": "25,254km",
+    "fuel": "가솔린",
+    "center": "서대구직영점",
+    "labels": [
+      "1인소유",
+      "제조사AS",
+      "보험이력없음"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61419603",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "1인소유;제조사AS;보험이력없음",
+      "mfgDt": "202408",
+      "prc": "4790",
+      "milg": "25254"
+    },
+    "firstRegistrationDate": "24년 8월식(25년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "없음",
+    "warningHistory": "없음",
+    "passed": true,
+    "needsReview": false,
+    "failures": [],
+    "unknowns": []
+  },
+  {
+    "listRank": 14,
+    "carCd": "61451006",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 2.5  스포츠 2WD",
+    "price": "4,790만원",
+    "year": "25년 1월식",
+    "mileage": "13,655km",
+    "fuel": "가솔린",
+    "center": "수원신갈직영점",
+    "labels": [
+      "특옵션",
+      "1인소유",
+      "짧은 Km"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61451006",
+    "api": {
+      "acdtHistCnts": "단순수리",
+      "acdtHistCd": "100",
+      "hotmarkNm": "특옵션;1인소유;짧은 Km",
+      "mfgDt": "202501",
+      "prc": "4790",
+      "milg": "13655"
+    },
+    "firstRegistrationDate": "25년 1월식",
+    "accidentHistory": "단순수리",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "총 1,217,150원 (1건)",
+    "warningHistory": "없음",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "내차 피해 있음",
+      "무사고 아님"
+    ],
+    "unknowns": []
+  },
+  {
+    "listRank": 15,
+    "carCd": "61452865",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 2.5  AWD",
+    "price": "4,750만원",
+    "year": "25년 1월식",
+    "mileage": "51,875km",
+    "fuel": "가솔린",
+    "center": "안양직영점",
+    "labels": [
+      "특옵션",
+      "1인소유",
+      "제조사AS"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61452865",
+    "api": {
+      "acdtHistCnts": "단순수리",
+      "acdtHistCd": "100",
+      "hotmarkNm": "특옵션;1인소유;제조사AS",
+      "mfgDt": "202501",
+      "prc": "4750",
+      "milg": "51875"
+    },
+    "firstRegistrationDate": "25년 1월식",
+    "accidentHistory": "단순수리",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "총 4,048,304원 (2건)",
+    "warningHistory": "없음",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "내차 피해 있음",
+      "무사고 아님"
+    ],
+    "unknowns": []
+  },
+  {
+    "listRank": 16,
+    "carCd": "61434539",
+    "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
+    "price": "4,740만원",
+    "year": "24년 1월식",
+    "mileage": "37,975km",
+    "fuel": "가솔린",
+    "center": "해운대직영점",
+    "labels": [
+      "보험이력없음",
+      "주행보조",
+      "베이지시트"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61434539",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "보험이력없음;주행보조;베이지시트",
+      "mfgDt": "202401",
+      "prc": "4740",
+      "milg": "37975"
+    },
+    "firstRegistrationDate": "24년 1월식",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "없음",
+    "warningHistory": "없음",
+    "passed": true,
+    "needsReview": false,
+    "failures": [],
+    "unknowns": []
+  },
+  {
+    "listRank": 17,
+    "carCd": "61448500",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 2.5  AWD",
+    "price": "4,690만원",
+    "year": "24년 10월식(25년형)",
+    "mileage": "38,693km",
+    "fuel": "가솔린",
+    "center": "용인직영점",
+    "labels": [
+      "1인소유",
+      "주행보조",
+      "베이지시트"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61448500",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "1인소유;주행보조;베이지시트",
+      "mfgDt": "202410",
+      "prc": "4690",
+      "milg": "38693"
+    },
+    "firstRegistrationDate": "24년 10월식(25년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "총 3,575,040원 (3건)",
+    "warningHistory": "없음",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "내차 피해 있음"
+    ],
+    "unknowns": []
+  },
+  {
+    "listRank": 18,
+    "carCd": "61420391",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 2.5  AWD",
+    "price": "4,680만원",
+    "year": "24년 9월식(25년형)",
+    "mileage": "30,952km",
+    "fuel": "가솔린",
+    "center": "대구직영점",
+    "labels": [
+      "특옵션",
+      "1인소유",
+      "짧은 Km"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61420391",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "특옵션;1인소유;짧은 Km",
+      "mfgDt": "202409",
+      "prc": "4680",
+      "milg": "30952"
+    },
+    "firstRegistrationDate": "24년 9월식(25년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "없음",
+    "warningHistory": "없음",
+    "passed": true,
+    "needsReview": false,
+    "failures": [],
+    "unknowns": []
+  },
+  {
+    "listRank": 19,
+    "carCd": "61446478",
+    "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
+    "price": "4,650만원",
+    "year": "24년 5월식",
+    "mileage": "22,123km",
+    "fuel": "가솔린",
+    "center": "홈서비스 메가센터",
+    "labels": [
+      "제조사AS",
+      "보험이력없음",
+      "베이지시트"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61446478",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "제조사AS;보험이력없음;베이지시트",
+      "mfgDt": "202405",
+      "prc": "4650",
+      "milg": "22123"
+    },
+    "firstRegistrationDate": "24년 5월식",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "있음",
+    "ownDamage": "없음",
+    "warningHistory": "특수용도 (대여)",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "주의 이력 있음",
+      "렌트 이력 있음"
+    ],
+    "unknowns": []
+  },
+  {
+    "listRank": 20,
+    "carCd": "61451228",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 2.5  AWD",
+    "price": "4,650만원",
+    "year": "24년 7월식(25년형)",
+    "mileage": "37,557km",
+    "fuel": "가솔린",
+    "center": "수원직영점",
+    "labels": [
+      "1인소유",
+      "보험이력없음",
+      "브라운시트"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61451228",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "1인소유;보험이력없음;브라운시트",
+      "mfgDt": "202407",
+      "prc": "4650",
+      "milg": "37557"
+    },
+    "firstRegistrationDate": "24년 7월식(25년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "없음",
+    "warningHistory": "없음",
+    "passed": true,
+    "needsReview": false,
+    "failures": [],
+    "unknowns": []
+  },
+  {
+    "listRank": 21,
+    "carCd": "61435492",
+    "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
+    "price": "4,490만원 4,620만원",
+    "year": "24년 4월식",
+    "mileage": "25,927km",
+    "fuel": "가솔린",
+    "center": "일산직영점",
+    "labels": [
+      "특옵션",
+      "4WD",
+      "주행보조"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61435492",
+    "api": {
+      "acdtHistCnts": "단순수리",
+      "acdtHistCd": "100",
+      "hotmarkNm": "특옵션;4WD;주행보조",
+      "mfgDt": "202404",
+      "prc": "4620",
+      "milg": "25927"
+    },
+    "firstRegistrationDate": "24년 4월식",
+    "accidentHistory": "단순수리",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "총 4,554,142원 (3건)",
+    "warningHistory": "없음",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "내차 피해 있음",
+      "무사고 아님"
+    ],
+    "unknowns": []
+  },
+  {
+    "listRank": 22,
+    "carCd": "61416292",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 2.5  AWD",
+    "price": "4,620만원",
+    "year": "24년 9월식(25년형)",
+    "mileage": "44,899km",
+    "fuel": "가솔린",
+    "center": "원주직영점",
+    "labels": [
+      "1인소유",
+      "제조사AS",
+      "브라운시트"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61416292",
+    "api": {
+      "acdtHistCnts": "단순수리",
+      "acdtHistCd": "100",
+      "hotmarkNm": "1인소유;제조사AS;브라운시트",
+      "mfgDt": "202409",
+      "prc": "4620",
+      "milg": "44899"
+    },
+    "firstRegistrationDate": "24년 9월식(25년형)",
+    "accidentHistory": "단순수리",
+    "ownerHistory": "이력 없는 [ 1인소유 ] 차량입니다.",
+    "rentHistory": "없음",
+    "ownDamage": "총 1,222,337원 (1건)",
+    "warningHistory": "없음",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "내차 피해 있음",
+      "무사고 아님"
+    ],
+    "unknowns": []
+  },
+  {
+    "listRank": 23,
+    "carCd": "61419615",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 2.5  2WD",
+    "price": "4,580만원",
+    "year": "24년 9월식(25년형)",
+    "mileage": "26,936km",
+    "fuel": "가솔린",
+    "center": "서대구직영점",
+    "labels": [
+      "특옵션",
+      "1인소유",
+      "베이지시트"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61419615",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "특옵션;1인소유;베이지시트",
+      "mfgDt": "202409",
+      "prc": "4580",
+      "milg": "26936"
+    },
+    "firstRegistrationDate": "24년 9월식(25년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "없음",
+    "warningHistory": "없음",
+    "passed": true,
+    "needsReview": false,
+    "failures": [],
+    "unknowns": []
+  },
+  {
+    "listRank": 24,
+    "carCd": "61446775",
+    "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
+    "price": "4,550만원",
+    "year": "24년 3월식",
+    "mileage": "10,370km",
+    "fuel": "가솔린",
+    "center": "홈서비스 메가센터",
+    "labels": [
+      "짧은 Km",
+      "제조사AS"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61446775",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "짧은 Km;제조사AS",
+      "mfgDt": "202403",
+      "prc": "4550",
+      "milg": "10370"
+    },
+    "firstRegistrationDate": "24년 3월식",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 2회",
+    "rentHistory": "없음",
+    "ownDamage": "총 2,957,770원 (1건)",
+    "warningHistory": "없음",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "내차 피해 있음"
+    ],
+    "unknowns": []
+  },
+  {
+    "listRank": 25,
+    "carCd": "61408211",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 2.5  2WD",
+    "price": "4,550만원",
+    "year": "24년 6월식(25년형)",
+    "mileage": "15,017km",
+    "fuel": "가솔린",
+    "center": "수원직영점",
+    "labels": [
+      "제조사AS",
+      "보험이력없음",
+      "주행보조"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61408211",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "제조사AS;보험이력없음;주행보조",
+      "mfgDt": "202406",
+      "prc": "4550",
+      "milg": "15017"
+    },
+    "firstRegistrationDate": "24년 6월식(25년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "없음",
+    "warningHistory": "없음",
+    "passed": true,
+    "needsReview": false,
+    "failures": [],
+    "unknowns": []
+  },
+  {
+    "listRank": 26,
+    "carCd": "61447328",
+    "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
+    "price": "4,530만원",
+    "year": "24년 1월식",
+    "mileage": "35,158km",
+    "fuel": "가솔린",
+    "center": "대구반야월직영점",
+    "labels": [
+      "특옵션",
+      "1인소유",
+      "제조사AS"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61447328",
+    "api": {
+      "acdtHistCnts": "단순수리",
+      "acdtHistCd": "100",
+      "hotmarkNm": "특옵션;1인소유;제조사AS",
+      "mfgDt": "202401",
+      "prc": "4530",
+      "milg": "35158"
+    },
+    "firstRegistrationDate": "24년 1월식",
+    "accidentHistory": "단순수리",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "없음",
+    "warningHistory": "없음",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "무사고 아님"
+    ],
+    "unknowns": []
+  },
+  {
+    "listRank": 27,
+    "carCd": "61437012",
+    "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
+    "price": "4,430만원",
+    "year": "24년 2월식",
+    "mileage": "25,000km",
+    "fuel": "가솔린",
+    "center": "오산동탄직영점",
+    "labels": [
+      "짧은 Km",
+      "제조사AS",
+      "주행보조"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61437012",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "짧은 Km;제조사AS;주행보조",
+      "mfgDt": "202402",
+      "prc": "4430",
+      "milg": "25000"
+    },
+    "firstRegistrationDate": "24년 2월식",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "있음",
+    "ownDamage": "없음",
+    "warningHistory": "특수용도 (대여)",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "주의 이력 있음",
+      "렌트 이력 있음"
+    ],
+    "unknowns": []
+  },
+  {
+    "listRank": 28,
+    "carCd": "61446717",
+    "title": "제네시스 GV70 (F/L) 가솔린 터보 2.5  2WD",
+    "price": "4,430만원",
+    "year": "24년 5월식(25년형)",
+    "mileage": "28,680km",
+    "fuel": "가솔린",
+    "center": "포항직영점",
+    "labels": [
+      "짧은 Km",
+      "제조사AS",
+      "주행보조"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61446717",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "짧은 Km;제조사AS;주행보조",
+      "mfgDt": "202405",
+      "prc": "4430",
+      "milg": "28680"
+    },
+    "firstRegistrationDate": "24년 5월식(25년형)",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 3회",
+    "rentHistory": "없음",
+    "ownDamage": "총 832,000원 (1건)",
+    "warningHistory": "없음",
+    "passed": false,
+    "needsReview": false,
+    "failures": [
+      "내차 피해 있음"
+    ],
+    "unknowns": []
+  },
+  {
+    "listRank": 29,
+    "carCd": "61425035",
+    "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
+    "price": "4,350만원",
+    "year": "24년 4월식",
+    "mileage": "27,720km",
+    "fuel": "가솔린",
+    "center": "고양직영점",
+    "labels": [
+      "특옵션",
+      "1인소유",
+      "주행보조"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61425035",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "특옵션;1인소유;주행보조",
+      "mfgDt": "202404",
+      "prc": "4350",
+      "milg": "27720"
+    },
+    "firstRegistrationDate": "24년 4월식",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "없음",
+    "warningHistory": "없음",
+    "passed": true,
+    "needsReview": false,
+    "failures": [],
+    "unknowns": []
+  },
+  {
+    "listRank": 30,
+    "carCd": "61425231",
+    "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 2WD",
+    "price": "4,330만원",
+    "year": "23년 6월식",
+    "mileage": "19,843km",
+    "fuel": "가솔린",
+    "center": "경기서부직영점",
+    "labels": [
+      "1인소유",
+      "제조사AS",
+      "보험이력없음"
+    ],
+    "listUrl": "https://m.kcar.com/bc/search/CarList?searchCond=%7B%22wr_txt_idx%22%3A%22GV70%22%2C%22pageno%22%3A1%2C%22orderFlag%22%3Atrue%2C%22orderBy%22%3A%22prc%3Adesc%22%7D",
+    "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61425231",
+    "api": {
+      "acdtHistCnts": "무사고",
+      "acdtHistCd": "300",
+      "hotmarkNm": "1인소유;제조사AS;보험이력없음",
+      "mfgDt": "202306",
+      "prc": "4330",
+      "milg": "19843"
+    },
+    "firstRegistrationDate": "23년 6월식",
+    "accidentHistory": "무사고",
+    "ownerHistory": "총 1회",
+    "rentHistory": "없음",
+    "ownDamage": "없음",
+    "warningHistory": "없음",
+    "passed": true,
+    "needsReview": false,
+    "failures": [],
+    "unknowns": []
+  }
+]
