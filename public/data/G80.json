@@ -1,10 +1,10 @@
 {
   "model": "G80",
   "status": "ready",
-  "reportFile": "kcar-mobile-g80-rg3-all-20261220-163140.json",
-  "generatedAt": "2026-12-20T07:31:40.000Z",
+  "reportFile": "kcar-mobile-g80-rg3-all-20261221-203818.json",
+  "generatedAt": "2026-12-21T11:38:18.000Z",
   "scanned": 30,
-  "matched": 12,
+  "matched": 10,
   "candidates": [
     {
       "rank": 1,
@@ -12,7 +12,7 @@
       "title": "제네시스 G80 (RG3) 일렉트리파이드 e-AWD ",
       "price": "6,850만원",
       "year": "24년 4월식",
-      "mileage": "18,883km",
+      "mileage": "18,884km",
       "accident": "무사고",
       "ownDamage": "없음",
       "owner": "총 1회",
@@ -92,24 +92,7 @@
       "unknowns": []
     },
     {
-      "rank": 12,
-      "id": "61448750",
-      "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
-      "price": "5,290만원 5,350만원",
-      "year": "24년 10월식(25년형)",
-      "mileage": "19,575km",
-      "accident": "무사고",
-      "ownDamage": "없음",
-      "owner": "총 1회",
-      "warning": "없음",
-      "rent": "없음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61448750",
-      "passed": true,
-      "failures": [],
-      "unknowns": []
-    },
-    {
-      "rank": 16,
+      "rank": 15,
       "id": "61446770",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 스포츠 패키지 2WD",
       "price": "5,290만원",
@@ -126,24 +109,7 @@
       "unknowns": []
     },
     {
-      "rank": 17,
-      "id": "61448432",
-      "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
-      "price": "5,240만원",
-      "year": "25년 2월식(26년형)",
-      "mileage": "9,748km",
-      "accident": "무사고",
-      "ownDamage": "없음",
-      "owner": "총 1회",
-      "warning": "없음",
-      "rent": "없음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61448432",
-      "passed": true,
-      "failures": [],
-      "unknowns": []
-    },
-    {
-      "rank": 18,
+      "rank": 16,
       "id": "61431118",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
       "price": "5,220만원",
@@ -160,7 +126,7 @@
       "unknowns": []
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "61412950",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 2WD",
       "price": "5,190만원",
@@ -177,35 +143,35 @@
       "unknowns": []
     },
     {
-      "rank": 26,
-      "id": "61446405",
+      "rank": 29,
+      "id": "61439929",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
-      "price": "5,090만원",
-      "year": "24년 10월식(25년형)",
-      "mileage": "12,905km",
+      "price": "4,930만원",
+      "year": "24년 7월식(25년형)",
+      "mileage": "52,595km",
       "accident": "무사고",
       "ownDamage": "없음",
       "owner": "총 1회",
       "warning": "없음",
       "rent": "없음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61446405",
+      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61439929",
       "passed": true,
       "failures": [],
       "unknowns": []
     },
     {
-      "rank": 29,
-      "id": "61447767",
+      "rank": 30,
+      "id": "61444590",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
-      "price": "5,050만원",
-      "year": "24년 4월식(25년형)",
-      "mileage": "36,346km",
+      "price": "4,870만원",
+      "year": "24년 2월식(25년형)",
+      "mileage": "21,229km",
       "accident": "무사고",
       "ownDamage": "없음",
-      "owner": "총 1회",
+      "owner": "총 0회",
       "warning": "없음",
       "rent": "없음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61447767",
+      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61444590",
       "passed": true,
       "failures": [],
       "unknowns": []
@@ -218,7 +184,7 @@
       "title": "제네시스 G80 (RG3) 일렉트리파이드 e-AWD ",
       "price": "6,850만원",
       "year": "24년 4월식",
-      "mileage": "18,883km",
+      "mileage": "18,884km",
       "accident": "무사고",
       "ownDamage": "없음",
       "owner": "총 1회",
@@ -253,18 +219,15 @@
       "price": "5,750만원",
       "year": "24년 2월식(25년형)",
       "mileage": "11,290km",
-      "accident": "사고",
-      "ownDamage": "총 6,920,000원 (1건)",
-      "owner": "총 1회",
-      "warning": "없음",
-      "rent": "없음",
       "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61434536",
       "passed": false,
-      "failures": [
-        "내차 피해 있음",
-        "무사고 아님"
-      ],
-      "unknowns": []
+      "failures": [],
+      "unknowns": [
+        "내차 피해 확인 불가",
+        "주의 이력 확인 불가",
+        "사고 여부 확인 불가",
+        "렌트 이력 확인 불가"
+      ]
     },
     {
       "rank": 4,
@@ -306,7 +269,7 @@
       "rank": 6,
       "id": "61426618",
       "title": "제네시스 G80 (RG3) 일렉트리파이드 e-AWD ",
-      "price": "5,610만원",
+      "price": "5,650만원",
       "year": "22년 7월식",
       "mileage": "35,920km",
       "accident": "무사고",
@@ -417,19 +380,22 @@
     },
     {
       "rank": 12,
-      "id": "61448750",
-      "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
-      "price": "5,290만원 5,350만원",
-      "year": "24년 10월식(25년형)",
-      "mileage": "19,575km",
+      "id": "61444475",
+      "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 3.5 4WD",
+      "price": "5,320만원",
+      "year": "24년 3월식(25년형)",
+      "mileage": "44,095km",
       "accident": "무사고",
-      "ownDamage": "없음",
-      "owner": "총 1회",
-      "warning": "없음",
-      "rent": "없음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61448750",
-      "passed": true,
-      "failures": [],
+      "ownDamage": "0건, 상대차 피해0건의 깔끔한 이력 보유중!",
+      "owner": "총 2회",
+      "warning": "특수용도 (대여)",
+      "rent": "있음",
+      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61444475",
+      "passed": false,
+      "failures": [
+        "주의 이력 있음",
+        "렌트 이력 있음"
+      ],
       "unknowns": []
     },
     {
@@ -455,26 +421,6 @@
     },
     {
       "rank": 14,
-      "id": "61444475",
-      "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 3.5 4WD",
-      "price": "5,320만원",
-      "year": "24년 3월식(25년형)",
-      "mileage": "44,095km",
-      "accident": "무사고",
-      "ownDamage": "0건, 상대차 피해0건의 깔끔한 이력 보유중!",
-      "owner": "총 2회",
-      "warning": "특수용도 (대여)",
-      "rent": "있음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61444475",
-      "passed": false,
-      "failures": [
-        "주의 이력 있음",
-        "렌트 이력 있음"
-      ],
-      "unknowns": []
-    },
-    {
-      "rank": 15,
       "id": "61448810",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
       "price": "5,310만원",
@@ -493,7 +439,7 @@
       "unknowns": []
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "61446770",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 스포츠 패키지 2WD",
       "price": "5,290만원",
@@ -510,24 +456,7 @@
       "unknowns": []
     },
     {
-      "rank": 17,
-      "id": "61448432",
-      "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
-      "price": "5,240만원",
-      "year": "25년 2월식(26년형)",
-      "mileage": "9,748km",
-      "accident": "무사고",
-      "ownDamage": "없음",
-      "owner": "총 1회",
-      "warning": "없음",
-      "rent": "없음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61448432",
-      "passed": true,
-      "failures": [],
-      "unknowns": []
-    },
-    {
-      "rank": 18,
+      "rank": 16,
       "id": "61431118",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
       "price": "5,220만원",
@@ -544,7 +473,7 @@
       "unknowns": []
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "61412950",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 2WD",
       "price": "5,190만원",
@@ -561,7 +490,7 @@
       "unknowns": []
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "61442419",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
       "price": "4,990만원 5,150만원",
@@ -581,7 +510,7 @@
       "unknowns": []
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "61446907",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
       "price": "5,150만원",
@@ -600,7 +529,7 @@
       "unknowns": []
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "61447520",
       "title": "제네시스 G80 (RG3) 일렉트리파이드 e-AWD ",
       "price": "5,140만원",
@@ -620,7 +549,7 @@
       "unknowns": []
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "61442417",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
       "price": "5,100만원",
@@ -640,7 +569,7 @@
       "unknowns": []
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "61439525",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
       "price": "5,090만원",
@@ -660,7 +589,7 @@
       "unknowns": []
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "61443713",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
       "price": "5,090만원",
@@ -680,24 +609,7 @@
       "unknowns": []
     },
     {
-      "rank": 26,
-      "id": "61446405",
-      "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
-      "price": "5,090만원",
-      "year": "24년 10월식(25년형)",
-      "mileage": "12,905km",
-      "accident": "무사고",
-      "ownDamage": "없음",
-      "owner": "총 1회",
-      "warning": "없음",
-      "rent": "없음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61446405",
-      "passed": true,
-      "failures": [],
-      "unknowns": []
-    },
-    {
-      "rank": 27,
+      "rank": 24,
       "id": "61444367",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
       "price": "5,090만원",
@@ -716,7 +628,7 @@
       "unknowns": []
     },
     {
-      "rank": 28,
+      "rank": 25,
       "id": "61442415",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
       "price": "4,950만원 5,070만원",
@@ -736,24 +648,7 @@
       "unknowns": []
     },
     {
-      "rank": 29,
-      "id": "61447767",
-      "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
-      "price": "5,050만원",
-      "year": "24년 4월식(25년형)",
-      "mileage": "36,346km",
-      "accident": "무사고",
-      "ownDamage": "없음",
-      "owner": "총 1회",
-      "warning": "없음",
-      "rent": "없음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61447767",
-      "passed": true,
-      "failures": [],
-      "unknowns": []
-    },
-    {
-      "rank": 30,
+      "rank": 26,
       "id": "61430132",
       "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 2WD",
       "price": "5,030만원",
@@ -772,14 +667,90 @@
         "렌트 이력 있음"
       ],
       "unknowns": []
+    },
+    {
+      "rank": 27,
+      "id": "61450951",
+      "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 2WD",
+      "price": "4,980만원",
+      "year": "25년 5월식(26년형)",
+      "mileage": "17,324km",
+      "accident": "무사고",
+      "ownDamage": "총 1,461,260원 (1건)",
+      "owner": "총 1회",
+      "warning": "없음",
+      "rent": "없음",
+      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61450951",
+      "passed": false,
+      "failures": [
+        "내차 피해 있음"
+      ],
+      "unknowns": []
+    },
+    {
+      "rank": 28,
+      "id": "61451270",
+      "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
+      "price": "4,980만원",
+      "year": "24년 4월식(25년형)",
+      "mileage": "36,775km",
+      "accident": "단순수리",
+      "ownDamage": "총 1,905,510원 (1건)",
+      "owner": "총 1회",
+      "warning": "없음",
+      "rent": "없음",
+      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61451270",
+      "passed": false,
+      "failures": [
+        "내차 피해 있음",
+        "무사고 아님"
+      ],
+      "unknowns": []
+    },
+    {
+      "rank": 29,
+      "id": "61439929",
+      "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
+      "price": "4,930만원",
+      "year": "24년 7월식(25년형)",
+      "mileage": "52,595km",
+      "accident": "무사고",
+      "ownDamage": "없음",
+      "owner": "총 1회",
+      "warning": "없음",
+      "rent": "없음",
+      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61439929",
+      "passed": true,
+      "failures": [],
+      "unknowns": []
+    },
+    {
+      "rank": 30,
+      "id": "61444590",
+      "title": "제네시스 G80 (RG3 F/L) 가솔린 터보 2.5 4WD",
+      "price": "4,870만원",
+      "year": "24년 2월식(25년형)",
+      "mileage": "21,229km",
+      "accident": "무사고",
+      "ownDamage": "없음",
+      "owner": "총 0회",
+      "warning": "없음",
+      "rent": "없음",
+      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61444590",
+      "passed": true,
+      "failures": [],
+      "unknowns": []
     }
   ],
   "failureSummary": {
-    "내차 피해 있음": 14,
-    "무사고 아님": 3,
+    "내차 피해 확인 불가": 1,
+    "주의 이력 확인 불가": 2,
+    "사고 여부 확인 불가": 1,
+    "렌트 이력 확인 불가": 1,
+    "내차 피해 있음": 15,
     "2023년 1월 이전 차량": 2,
-    "주의 이력 확인 불가": 1,
     "주의 이력 있음": 6,
-    "렌트 이력 있음": 6
+    "렌트 이력 있음": 6,
+    "무사고 아님": 3
   }
 }
