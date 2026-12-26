@@ -1,10 +1,10 @@
 {
   "model": "GV70",
   "status": "ready",
-  "reportFile": "kcar-mobile-gv70-all-20261225-182434.json",
-  "generatedAt": "2026-12-25T09:24:34.000Z",
+  "reportFile": "kcar-mobile-gv70-all-20261226-172626.json",
+  "generatedAt": "2026-12-26T08:26:26.000Z",
   "scanned": 30,
-  "matched": 9,
+  "matched": 10,
   "candidates": [
     {
       "rank": 1,
@@ -24,7 +24,24 @@
       "unknowns": []
     },
     {
-      "rank": 7,
+      "rank": 2,
+      "id": "61456782",
+      "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
+      "price": "4,530만원",
+      "year": "24년 5월식",
+      "mileage": "13,438km",
+      "accident": "무사고",
+      "ownDamage": "없음",
+      "owner": "총 1회",
+      "warning": "없음",
+      "rent": "없음",
+      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61456782",
+      "passed": true,
+      "failures": [],
+      "unknowns": []
+    },
+    {
+      "rank": 8,
       "id": "61425035",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
       "price": "4,290만원 4,350만원",
@@ -41,7 +58,7 @@
       "unknowns": []
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "61425231",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 2WD",
       "price": "4,340만원",
@@ -53,23 +70,6 @@
       "warning": "없음",
       "rent": "없음",
       "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61425231",
-      "passed": true,
-      "failures": [],
-      "unknowns": []
-    },
-    {
-      "rank": 9,
-      "id": "61455447",
-      "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
-      "price": "4,280만원",
-      "year": "23년 4월식",
-      "mileage": "23,566km",
-      "accident": "무사고",
-      "ownDamage": "없음",
-      "owner": "총 0회",
-      "warning": "없음",
-      "rent": "없음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61455447",
       "passed": true,
       "failures": [],
       "unknowns": []
@@ -92,7 +92,24 @@
       "unknowns": []
     },
     {
-      "rank": 16,
+      "rank": 11,
+      "id": "61455447",
+      "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
+      "price": "4,280만원",
+      "year": "23년 4월식",
+      "mileage": "23,566km",
+      "accident": "무사고",
+      "ownDamage": "없음",
+      "owner": "총 1회",
+      "warning": "없음",
+      "rent": "없음",
+      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61455447",
+      "passed": true,
+      "failures": [],
+      "unknowns": []
+    },
+    {
+      "rank": 17,
       "id": "61455554",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
       "price": "4,050만원",
@@ -109,7 +126,7 @@
       "unknowns": []
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": "61450405",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 2WD",
       "price": "3,980만원",
@@ -126,7 +143,7 @@
       "unknowns": []
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "61438827",
       "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
       "price": "3,930만원",
@@ -143,7 +160,7 @@
       "unknowns": []
     },
     {
-      "rank": 26,
+      "rank": 27,
       "id": "61452923",
       "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
       "price": "3,890만원",
@@ -180,6 +197,23 @@
     },
     {
       "rank": 2,
+      "id": "61456782",
+      "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
+      "price": "4,530만원",
+      "year": "24년 5월식",
+      "mileage": "13,438km",
+      "accident": "무사고",
+      "ownDamage": "없음",
+      "owner": "총 1회",
+      "warning": "없음",
+      "rent": "없음",
+      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61456782",
+      "passed": true,
+      "failures": [],
+      "unknowns": []
+    },
+    {
+      "rank": 3,
       "id": "61446775",
       "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
       "price": "4,520만원",
@@ -198,7 +232,7 @@
       "unknowns": []
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "61435492",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
       "price": "4,510만원",
@@ -218,7 +252,7 @@
       "unknowns": []
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "61454945",
       "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
       "price": "4,460만원",
@@ -238,7 +272,7 @@
       "unknowns": []
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "61437012",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
       "price": "4,350만원 4,430만원",
@@ -258,7 +292,7 @@
       "unknowns": []
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "61456741",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
       "price": "4,420만원",
@@ -266,7 +300,7 @@
       "mileage": "13,304km",
       "accident": "단순수리",
       "ownDamage": "총 1,574,808원 (1건)",
-      "owner": "총 0회",
+      "owner": "총 1회",
       "warning": "없음",
       "rent": "없음",
       "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61456741",
@@ -278,7 +312,7 @@
       "unknowns": []
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "61425035",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
       "price": "4,290만원 4,350만원",
@@ -295,7 +329,7 @@
       "unknowns": []
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "61425231",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 2WD",
       "price": "4,340만원",
@@ -307,23 +341,6 @@
       "warning": "없음",
       "rent": "없음",
       "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61425231",
-      "passed": true,
-      "failures": [],
-      "unknowns": []
-    },
-    {
-      "rank": 9,
-      "id": "61455447",
-      "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
-      "price": "4,280만원",
-      "year": "23년 4월식",
-      "mileage": "23,566km",
-      "accident": "무사고",
-      "ownDamage": "없음",
-      "owner": "총 0회",
-      "warning": "없음",
-      "rent": "없음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61455447",
       "passed": true,
       "failures": [],
       "unknowns": []
@@ -347,6 +364,23 @@
     },
     {
       "rank": 11,
+      "id": "61455447",
+      "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
+      "price": "4,280만원",
+      "year": "23년 4월식",
+      "mileage": "23,566km",
+      "accident": "무사고",
+      "ownDamage": "없음",
+      "owner": "총 1회",
+      "warning": "없음",
+      "rent": "없음",
+      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61455447",
+      "passed": true,
+      "failures": [],
+      "unknowns": []
+    },
+    {
+      "rank": 12,
       "id": "61440341",
       "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
       "price": "4,160만원",
@@ -361,27 +395,6 @@
       "passed": false,
       "failures": [
         "내차 피해 있음"
-      ],
-      "unknowns": []
-    },
-    {
-      "rank": 12,
-      "id": "61436936",
-      "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
-      "price": "4,120만원",
-      "year": "23년 7월식",
-      "mileage": "31,329km",
-      "accident": "단순수리",
-      "ownDamage": "없음",
-      "owner": "총 1회",
-      "warning": "특수용도 (대여)",
-      "rent": "있음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61436936",
-      "passed": false,
-      "failures": [
-        "주의 이력 있음",
-        "무사고 아님",
-        "렌트 이력 있음"
       ],
       "unknowns": []
     },
@@ -406,6 +419,27 @@
     },
     {
       "rank": 14,
+      "id": "61436936",
+      "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
+      "price": "4,120만원",
+      "year": "23년 7월식",
+      "mileage": "31,329km",
+      "accident": "단순수리",
+      "ownDamage": "없음",
+      "owner": "총 1회",
+      "warning": "특수용도 (대여)",
+      "rent": "있음",
+      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61436936",
+      "passed": false,
+      "failures": [
+        "주의 이력 있음",
+        "무사고 아님",
+        "렌트 이력 있음"
+      ],
+      "unknowns": []
+    },
+    {
+      "rank": 15,
       "id": "61428757",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
       "price": "3,990만원 4,090만원",
@@ -427,7 +461,7 @@
       ]
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "61445215",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 2WD",
       "price": "4,050만원",
@@ -449,7 +483,7 @@
       "unknowns": []
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "61455554",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
       "price": "4,050만원",
@@ -466,7 +500,7 @@
       "unknowns": []
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": "61446773",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 2WD",
       "price": "4,020만원",
@@ -482,27 +516,6 @@
       "failures": [
         "내차 피해 있음",
         "무사고 아님"
-      ],
-      "unknowns": []
-    },
-    {
-      "rank": 18,
-      "id": "61437759",
-      "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
-      "price": "3,990만원",
-      "year": "22년 10월식(23년형)",
-      "mileage": "52,806km",
-      "accident": "무사고",
-      "ownDamage": "없음",
-      "owner": "총 1회",
-      "warning": "특수용도 (대여)",
-      "rent": "있음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61437759",
-      "passed": false,
-      "failures": [
-        "2023년 1월 이전 차량",
-        "주의 이력 있음",
-        "렌트 이력 있음"
       ],
       "unknowns": []
     },
@@ -528,6 +541,27 @@
     },
     {
       "rank": 20,
+      "id": "61437759",
+      "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
+      "price": "3,990만원",
+      "year": "22년 10월식(23년형)",
+      "mileage": "52,806km",
+      "accident": "무사고",
+      "ownDamage": "없음",
+      "owner": "총 1회",
+      "warning": "특수용도 (대여)",
+      "rent": "있음",
+      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61437759",
+      "passed": false,
+      "failures": [
+        "2023년 1월 이전 차량",
+        "주의 이력 있음",
+        "렌트 이력 있음"
+      ],
+      "unknowns": []
+    },
+    {
+      "rank": 21,
       "id": "61450405",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 2WD",
       "price": "3,980만원",
@@ -544,7 +578,7 @@
       "unknowns": []
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": "61426654",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
       "price": "3,970만원",
@@ -563,7 +597,7 @@
       "unknowns": []
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "61454145",
       "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
       "price": "3,930만원",
@@ -583,7 +617,7 @@
       "unknowns": []
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "61438827",
       "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
       "price": "3,930만원",
@@ -600,7 +634,7 @@
       "unknowns": []
     },
     {
-      "rank": 24,
+      "rank": 25,
       "id": "61441071",
       "title": "제네시스 GV70 가솔린 터보 3.5 스포츠 AWD",
       "price": "3,910만원",
@@ -621,7 +655,7 @@
       "unknowns": []
     },
     {
-      "rank": 25,
+      "rank": 26,
       "id": "61454125",
       "title": "제네시스 GV70 디젤 2.2 AWD",
       "price": "3,900만원",
@@ -643,7 +677,7 @@
       ]
     },
     {
-      "rank": 26,
+      "rank": 27,
       "id": "61452923",
       "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
       "price": "3,890만원",
@@ -660,7 +694,7 @@
       "unknowns": []
     },
     {
-      "rank": 27,
+      "rank": 28,
       "id": "61450587",
       "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
       "price": "3,880만원",
@@ -682,7 +716,7 @@
       "unknowns": []
     },
     {
-      "rank": 28,
+      "rank": 29,
       "id": "61455702",
       "title": "제네시스 GV70 가솔린 터보 2.5 스포츠 AWD",
       "price": "3,870만원",
@@ -690,7 +724,7 @@
       "mileage": "20,326km",
       "accident": "무사고",
       "ownDamage": "총 4,506,987원 (2건)",
-      "owner": "총 0회",
+      "owner": "총 1회",
       "warning": "없음",
       "rent": "없음",
       "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61455702",
@@ -701,7 +735,7 @@
       "unknowns": []
     },
     {
-      "rank": 29,
+      "rank": 30,
       "id": "61435221",
       "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
       "price": "3,860만원",
@@ -718,35 +752,13 @@
         "내차 피해 있음"
       ],
       "unknowns": []
-    },
-    {
-      "rank": 30,
-      "id": "61447707",
-      "title": "제네시스 GV70 가솔린 터보 2.5 AWD",
-      "price": "3,850만원",
-      "year": "23년 2월식",
-      "mileage": "40,563km",
-      "accident": "사고",
-      "ownDamage": "총 2,353,090원 (2건)",
-      "owner": "총 1회",
-      "warning": "특수용도 (대여)",
-      "rent": "있음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61447707",
-      "passed": false,
-      "failures": [
-        "내차 피해 있음",
-        "주의 이력 있음",
-        "무사고 아님",
-        "렌트 이력 있음"
-      ],
-      "unknowns": []
     }
   ],
   "failureSummary": {
-    "내차 피해 있음": 14,
-    "무사고 아님": 9,
-    "주의 이력 있음": 8,
-    "렌트 이력 있음": 8,
+    "내차 피해 있음": 13,
+    "무사고 아님": 8,
+    "주의 이력 있음": 7,
+    "렌트 이력 있음": 7,
     "연식/최초등록일 확인 불가": 1,
     "2023년 1월 이전 차량": 6,
     "주의 이력 확인 불가": 1
