@@ -1,8 +1,8 @@
 {
   "model": "GV80",
   "status": "ready",
-  "reportFile": "kcar-mobile-gv80-all-20261231-192525.json",
-  "generatedAt": "2026-12-31T10:25:25.000Z",
+  "reportFile": "kcar-mobile-gv80-all-20270101-192516.json",
+  "generatedAt": "2027-01-01T10:25:16.000Z",
   "scanned": 30,
   "matched": 6,
   "candidates": [
@@ -32,7 +32,7 @@
       "mileage": "23,879km",
       "accident": "무사고",
       "ownDamage": "없음",
-      "owner": "총 2회",
+      "owner": "총 3회",
       "warning": "없음",
       "rent": "없음",
       "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61456629",
@@ -156,7 +156,7 @@
       "mileage": "23,879km",
       "accident": "무사고",
       "ownDamage": "없음",
-      "owner": "총 2회",
+      "owner": "총 3회",
       "warning": "없음",
       "rent": "없음",
       "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61456629",
@@ -190,7 +190,7 @@
       "mileage": "47,339km",
       "accident": "무사고",
       "ownDamage": "총 571,894원 (1건)",
-      "owner": "총 2회",
+      "owner": "총 3회",
       "warning": "특수용도 (대여)",
       "rent": "있음",
       "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61443873",
@@ -517,28 +517,6 @@
     },
     {
       "rank": 22,
-      "id": "61459082",
-      "title": "제네시스 GV80 디젤 3.0 AWD (5인승)",
-      "price": "4,320만원",
-      "year": "22년 12월식",
-      "mileage": "71,149km",
-      "accident": "무사고",
-      "ownDamage": "총 1,277,161원 (1건)",
-      "owner": "총 1회",
-      "warning": "특수용도 (대여)",
-      "rent": "있음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61459082",
-      "passed": false,
-      "failures": [
-        "2023년 1월 이전 차량",
-        "내차 피해 있음",
-        "주의 이력 있음",
-        "렌트 이력 있음"
-      ],
-      "unknowns": []
-    },
-    {
-      "rank": 23,
       "id": "61429588",
       "title": "제네시스 GV80 디젤 3.0 AWD (5인승)",
       "price": "4,320만원",
@@ -555,6 +533,28 @@
         "내차 피해 있음",
         "주의 이력 있음",
         "무사고 아님",
+        "렌트 이력 있음"
+      ],
+      "unknowns": []
+    },
+    {
+      "rank": 23,
+      "id": "61459082",
+      "title": "제네시스 GV80 디젤 3.0 AWD (5인승)",
+      "price": "4,320만원",
+      "year": "22년 12월식",
+      "mileage": "71,149km",
+      "accident": "무사고",
+      "ownDamage": "총 1,277,161원 (1건)",
+      "owner": "총 1회",
+      "warning": "특수용도 (대여)",
+      "rent": "있음",
+      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61459082",
+      "passed": false,
+      "failures": [
+        "2023년 1월 이전 차량",
+        "내차 피해 있음",
+        "주의 이력 있음",
         "렌트 이력 있음"
       ],
       "unknowns": []
@@ -599,6 +599,25 @@
     },
     {
       "rank": 26,
+      "id": "61455344",
+      "title": "제네시스 GV80 가솔린 2.5 AWD (7인승)",
+      "price": "4,290만원",
+      "year": "22년 12월식",
+      "mileage": "53,158km",
+      "accident": "무사고",
+      "ownDamage": "0건, 상대차 피해0건의 깔끔한 이력 보유중!",
+      "owner": "총 1회",
+      "warning": "없음",
+      "rent": "없음",
+      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61455344",
+      "passed": false,
+      "failures": [
+        "2023년 1월 이전 차량"
+      ],
+      "unknowns": []
+    },
+    {
+      "rank": 27,
       "id": "61448431",
       "title": "제네시스 GV80 가솔린 2.5 AWD (6인승)",
       "price": "4,290만원",
@@ -615,25 +634,6 @@
         "2023년 1월 이전 차량",
         "주의 이력 있음",
         "렌트 이력 있음"
-      ],
-      "unknowns": []
-    },
-    {
-      "rank": 27,
-      "id": "61455344",
-      "title": "제네시스 GV80 가솔린 2.5 AWD (7인승)",
-      "price": "4,290만원",
-      "year": "22년 12월식",
-      "mileage": "53,158km",
-      "accident": "무사고",
-      "ownDamage": "0건, 상대차 피해0건의 깔끔한 이력 보유중!",
-      "owner": "총 1회",
-      "warning": "없음",
-      "rent": "없음",
-      "url": "https://m.kcar.com/bc/detail/CarInfoDtl?i_sCarCd=EC61455344",
-      "passed": false,
-      "failures": [
-        "2023년 1월 이전 차량"
       ],
       "unknowns": []
     },
